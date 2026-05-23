@@ -1,0 +1,327 @@
+/* ===== REWARDS PAGE ===== */
+
+/* Hero */
+.rewards-hero {
+  background: #DA291C;
+  color: #fff;
+  padding: 80px 40px;
+  overflow: hidden;
+}
+
+.rewards-hero-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+.rewards-hero-text {
+  flex: 1;
+  max-width: 540px;
+}
+
+.rewards-badge {
+  display: inline-block;
+  background: #FFC72C;
+  color: #1a1a1a;
+  font-size: 13px;
+  font-weight: 800;
+  padding: 6px 14px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.rewards-hero h1 {
+  font-size: 48px;
+  font-weight: 900;
+  margin-bottom: 20px;
+  line-height: 1.1;
+}
+
+.rewards-hero p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  opacity: 0.95;
+}
+
+.rewards-note {
+  font-size: 12px !important;
+  opacity: 0.75 !important;
+  margin-bottom: 24px !important;
+}
+
+.rewards-cta {
+  font-size: 16px;
+  padding: 16px 36px;
+}
+
+/* Hero Graphic */
+.rewards-hero-graphic {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  position: relative;
+}
+
+.points-circle {
+  width: 160px;
+  height: 160px;
+  background: #FFC72C;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #1a1a1a;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+  transform: rotate(-5deg);
+  animation: pulsePoints 4s infinite alternate ease-in-out;
+}
+
+@keyframes pulsePoints {
+  0% { transform: scale(1) rotate(-5deg); }
+  100% { transform: scale(1.05) rotate(0deg); }
+}
+
+.points-num {
+  font-size: 48px;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.points-label {
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.points-arrow {
+  font-size: 40px;
+  color: #FFC72C;
+  font-weight: 300;
+  animation: bounceDown 2s infinite;
+}
+
+@keyframes bounceDown {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(10px); }
+}
+
+.points-tiers-mini {
+  background: #fff;
+  border-radius: 16px;
+  padding: 16px;
+  width: 240px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.mini-tier {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 13px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.mini-tier:last-child {
+  border-bottom: none;
+}
+
+.mini-tier-pts {
+  color: #DA291C;
+}
+
+.mini-tier-arrow {
+  color: #555;
+  font-weight: 600;
+}
+
+/* How it Works */
+.rewards-how {
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.rewards-how h2, .rewards-tiers h2 {
+  font-size: 36px;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin-bottom: 16px;
+}
+
+.rewards-how-sub {
+  font-size: 18px;
+  color: #555;
+  max-width: 600px;
+  margin: 0 auto 50px;
+}
+
+.rewards-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.rewards-step-card {
+  text-align: left;
+  padding: 30px;
+  border-radius: 16px;
+  background: #f9f9f9;
+  position: relative;
+}
+
+.rewards-step-num {
+  width: 48px;
+  height: 48px;
+  background: #FFC72C;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin-bottom: 20px;
+}
+
+.rewards-step-card h3 {
+  font-size: 20px;
+  font-weight: 800;
+  margin-bottom: 12px;
+  color: #1a1a1a;
+}
+
+.rewards-step-card p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Tiers */
+.rewards-tiers {
+  background: #f4f4f4;
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.tiers-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-top: 50px;
+}
+
+.tier-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 30px 20px;
+  text-align: center;
+  border-top: 6px solid #ccc;
+  transition: transform 0.2s;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.tier-card:hover {
+  transform: translateY(-5px);
+}
+
+.tier-emoji {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.tier-points {
+  font-size: 24px;
+  font-weight: 900;
+  margin-bottom: 24px;
+}
+
+.tier-items {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+}
+
+.tier-items li {
+  font-size: 14px;
+  color: #1a1a1a;
+  font-weight: 600;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.tier-items li:last-child {
+  border-bottom: none;
+}
+
+/* FAQs */
+.rewards-faq {
+  padding: 80px 40px;
+}
+
+.rewards-faq h2 {
+  font-size: 32px;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.faq-list {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.faq-item {
+  border-bottom: 1px solid #ddd;
+}
+
+.faq-q {
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  padding: 24px 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a1a1a;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.faq-chevron {
+  color: #DA291C;
+  font-size: 14px;
+}
+
+.faq-a {
+  padding: 0 0 24px;
+  font-size: 15px;
+  color: #555;
+  line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+  .rewards-hero-inner { flex-direction: column; text-align: center; }
+  .rewards-steps, .tiers-grid { grid-template-columns: 1fr; }
+  .rewards-step-card { display: flex; flex-direction: column; align-items: center; text-align: center; }
+}
+
+@media (max-width: 768px) {
+  .rewards-hero h1 { font-size: 36px; }
+  .rewards-how h2, .rewards-tiers h2 { font-size: 28px; }
+  .rewards-faq h2 { font-size: 26px; }
+}

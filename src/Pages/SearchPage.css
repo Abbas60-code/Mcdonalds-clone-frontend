@@ -1,0 +1,147 @@
+/* ===== SEARCH PAGE ===== */
+
+.search-page-section {
+  padding: 80px 40px;
+  min-height: 60vh;
+}
+
+.search-header {
+  max-width: 800px;
+  margin: 0 auto 50px;
+  text-align: center;
+}
+
+.search-header h1 {
+  font-size: 46px;
+  font-weight: 900;
+  margin-bottom: 30px;
+  color: #1a1a1a;
+}
+
+.search-form-large {
+  display: flex;
+  gap: 16px;
+}
+
+.search-form-large input {
+  flex: 1;
+  padding: 20px 24px;
+  font-size: 20px;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.search-form-large input:focus {
+  border-color: #FFC72C;
+}
+
+.search-form-large button {
+  padding: 0 40px;
+  font-size: 20px;
+  border-radius: 12px;
+}
+
+/* Results */
+.search-results-area {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.results-count {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 30px;
+  font-weight: 600;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.search-results-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.search-result-item {
+  background: #f9f9f9;
+  padding: 30px;
+  border-radius: 12px;
+  border-left: 4px solid #DA291C;
+}
+
+.result-type {
+  font-size: 12px;
+  font-weight: 800;
+  color: #555;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.search-result-item h3 {
+  margin: 0;
+}
+
+.search-result-item a {
+  font-size: 24px;
+  font-weight: 800;
+  color: #1a1a1a;
+  text-decoration: none;
+}
+
+.search-result-item a:hover {
+  color: #DA291C;
+  text-decoration: underline;
+}
+
+/* No Results */
+.no-results {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.no-results h2 {
+  font-size: 28px;
+  color: #1a1a1a;
+  margin-bottom: 16px;
+}
+
+.no-results p {
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.popular-searches p {
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 12px;
+}
+
+.popular-tags {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.popular-tags button {
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.popular-tags button:hover {
+  border-color: #1a1a1a;
+  background: #f0f0f0;
+}
+
+@media (max-width: 768px) {
+  .search-form-large { flex-direction: column; }
+  .search-form-large button { padding: 16px; }
+  .search-header h1 { font-size: 32px; }
+}

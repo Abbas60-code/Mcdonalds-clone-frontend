@@ -1,0 +1,162 @@
+/* Modal Overlay */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Modal Box */
+.modal-box {
+  background: #fff;
+  border-radius: 12px;
+  padding: 40px 36px 28px 36px;
+  max-width: 520px;
+  width: 90%;
+  position: relative;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.25);
+  animation: slideUp 0.25s ease;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* Close Button */
+.modal-close {
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  background: none;
+  border: none;
+  font-size: 22px;
+  color: #333;
+  cursor: pointer;
+  line-height: 1;
+  padding: 4px 8px;
+  border-radius: 50%;
+  transition: background 0.2s;
+}
+
+.modal-close:hover {
+  background: #f0f0f0;
+}
+
+/* Heading */
+.modal-heading {
+  font-size: 28px;
+  font-weight: 800;
+  color: #1a1a1a;
+  text-align: center;
+  line-height: 1.25;
+  margin-bottom: 18px;
+}
+
+/* Subheading */
+.modal-subheading {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 14px;
+}
+
+/* Option Cards */
+.order-option-card {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1.5px solid #ddd;
+  border-radius: 10px;
+  padding: 18px 20px;
+  background: #fff;
+  cursor: pointer;
+  margin-bottom: 14px;
+  text-align: left;
+  transition: border-color 0.2s, box-shadow 0.2s, transform 0.1s;
+}
+
+.order-option-card:hover {
+  border-color: #FFC72C;
+  box-shadow: 0 4px 16px rgba(255, 199, 44, 0.25);
+  transform: translateY(-1px);
+}
+
+.order-option-info {
+  flex: 1;
+  padding-right: 16px;
+}
+
+.order-option-info strong {
+  display: block;
+  font-size: 15px;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin-bottom: 5px;
+}
+
+.order-option-info p {
+  font-size: 13px;
+  color: #444;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Right side icons */
+.order-option-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.mcd-icon-wrap {
+  width: 46px;
+  height: 46px;
+  background: #DA291C;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+}
+
+.mcd-icon-wrap img {
+  filter: brightness(0) invert(1);
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+.delivery-icon-wrap {
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.arrow-icon {
+  font-size: 26px;
+  color: #555;
+  font-weight: 300;
+  line-height: 1;
+}
+
+/* Disclaimer */
+.modal-disclaimer {
+  font-size: 11px;
+  color: #666;
+  line-height: 1.6;
+  margin-top: 6px;
+}

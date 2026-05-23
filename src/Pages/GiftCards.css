@@ -1,0 +1,132 @@
+/* ===== GIFT CARDS PAGE ===== */
+
+.gift-hero {
+  background: linear-gradient(135deg, #1a1a1a 0%, #333 100%);
+  color: #fff;
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.gift-hero-inner {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.gift-hero h1 {
+  font-size: 46px;
+  font-weight: 900;
+  color: #FFC72C;
+  margin-bottom: 24px;
+}
+
+.gift-hero p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #ddd;
+}
+
+/* Sections */
+.gift-sections {
+  padding: 80px 40px;
+}
+
+.gift-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.gift-card {
+  border: 1px solid #eee;
+  border-radius: 16px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.gift-emoji {
+  font-size: 64px;
+  margin-bottom: 24px;
+}
+
+.gift-card h2 {
+  font-size: 28px;
+  font-weight: 900;
+  color: #1a1a1a;
+  margin-bottom: 16px;
+}
+
+.gift-card p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 24px;
+  flex: 1;
+}
+
+.gift-note {
+  font-size: 12px !important;
+  color: #888 !important;
+  margin-bottom: 30px !important;
+  flex: none !important;
+}
+
+.gift-btn {
+  font-size: 15px;
+  padding: 14px 30px;
+}
+
+/* Info Text Blocks */
+.gift-info {
+  padding: 0 40px 80px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.info-block {
+  margin-bottom: 40px;
+}
+
+.info-block h3 {
+  font-size: 24px;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin-bottom: 16px;
+}
+
+.info-block p {
+  font-size: 15px;
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.text-link {
+  color: #DA291C;
+  font-weight: 800;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.text-link:hover {
+  text-decoration: underline;
+}
+
+.legal-block {
+  border-top: 1px solid #eee;
+  padding-top: 40px;
+}
+
+.legal-text {
+  font-size: 11px !important;
+  color: #888 !important;
+  line-height: 1.5 !important;
+}
+
+@media (max-width: 768px) {
+  .gift-grid { grid-template-columns: 1fr; }
+  .gift-hero h1 { font-size: 36px; }
+}

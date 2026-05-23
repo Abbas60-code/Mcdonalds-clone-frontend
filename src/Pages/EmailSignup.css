@@ -1,0 +1,127 @@
+/* ===== EMAIL SIGNUP PAGE ===== */
+
+.email-signup-section {
+  padding: 80px 40px;
+  display: flex;
+  justify-content: center;
+  min-height: 60vh;
+}
+
+.email-signup-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 50px;
+  max-width: 600px;
+  width: 100%;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+  border-top: 8px solid #DA291C;
+}
+
+.email-signup-card h1 {
+  font-size: 36px;
+  font-weight: 900;
+  color: #1a1a1a;
+  margin-bottom: 16px;
+}
+
+.email-subtitle {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.email-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 8px;
+}
+
+.form-group input {
+  padding: 14px 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus {
+  border-color: #007bff;
+}
+
+.form-checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  text-align: left;
+}
+
+.form-checkbox input {
+  margin-top: 4px;
+  width: 18px;
+  height: 18px;
+}
+
+.form-checkbox label {
+  font-size: 13px;
+  color: #555;
+  line-height: 1.5;
+}
+
+.form-checkbox a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.form-checkbox a:hover {
+  text-decoration: underline;
+}
+
+.email-submit-btn {
+  font-size: 16px;
+  padding: 16px;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.success-message {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.success-message h2 {
+  font-size: 28px;
+  color: #43a047;
+  margin-bottom: 16px;
+}
+
+.success-message p {
+  font-size: 16px;
+  margin-bottom: 24px;
+}
+
+@media (max-width: 768px) {
+  .email-signup-section {
+    padding: 40px 20px;
+  }
+  .email-signup-card {
+    padding: 30px 20px;
+  }
+  .email-signup-card h1 {
+    font-size: 28px;
+  }
+}

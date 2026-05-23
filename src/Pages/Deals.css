@@ -1,0 +1,275 @@
+/* ===== DEALS PAGE ===== */
+
+.deals-hero {
+  background: #FFF8E1;
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.deals-hero-inner {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.deals-hero h1 {
+  font-size: 46px;
+  font-weight: 900;
+  color: #1a1a1a;
+  margin-bottom: 20px;
+}
+
+.deals-hero p {
+  font-size: 18px;
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.deals-hero-btn {
+  font-size: 16px;
+  padding: 16px 36px;
+}
+
+/* Feature Accent */
+.deals-feature {
+  padding: 60px 40px;
+}
+
+.deals-feature-card {
+  background: #DA291C;
+  border-radius: 20px;
+  padding: 50px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.deals-feature-emoji {
+  font-size: 120px;
+  background: rgba(255,255,255,0.1);
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.deals-feature-content h2 {
+  font-size: 36px;
+  font-weight: 900;
+  margin-bottom: 16px;
+}
+
+.deals-feature-content p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.deals-note {
+  font-size: 12px !important;
+  opacity: 0.8 !important;
+  margin-bottom: 30px !important;
+}
+
+/* Ways to save */
+.deals-ways {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.deals-ways h2 {
+  font-size: 36px;
+  font-weight: 900;
+  margin-bottom: 12px;
+}
+
+.deals-ways-sub {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 50px;
+}
+
+.deals-ways-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.deals-way-card {
+  background: #f9f9f9;
+  border-radius: 16px;
+  padding: 40px 24px;
+  position: relative;
+  transition: transform 0.2s;
+}
+
+.deals-way-card:hover {
+  transform: translateY(-5px);
+  background: #FFF8E1;
+}
+
+.deals-way-emoji {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.deals-way-num {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  width: 30px;
+  height: 30px;
+  background: #FFC72C;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 14px;
+}
+
+.deals-way-card h3 {
+  font-size: 20px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.deals-way-card p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.5;
+}
+
+.center { text-align: center; }
+
+/* Under $3 */
+.deals-under3 {
+  background: #1a1a1a;
+  color: #fff;
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.deals-under3 h2 {
+  font-size: 36px;
+  font-weight: 900;
+  margin-bottom: 50px;
+  color: #FFC72C;
+}
+
+.under3-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  max-width: 800px;
+  margin: 0 auto 50px;
+  text-align: left;
+}
+
+.under3-col {
+  background: #2a2a2a;
+  padding: 30px;
+  border-radius: 16px;
+}
+
+.under3-col h3 {
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 20px;
+  color: #fff;
+  border-bottom: 2px solid #444;
+  padding-bottom: 10px;
+}
+
+.under3-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.under3-col li {
+  font-size: 16px;
+  font-weight: 600;
+  color: #ddd;
+  padding: 12px 0;
+  border-bottom: 1px solid #333;
+}
+
+.under3-col li:last-child {
+  border-bottom: none;
+}
+
+/* Meal Deals */
+.deals-meal-deals {
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.deals-meal-deals h2 {
+  font-size: 36px;
+  font-weight: 900;
+  margin-bottom: 50px;
+}
+
+.meal-deals-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.meal-deal-card {
+  border-radius: 20px;
+  padding: 40px;
+  border-top: 6px solid;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+}
+
+.meal-deal-emoji {
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.meal-deal-card h3 {
+  font-size: 24px;
+  font-weight: 900;
+  margin-bottom: 20px;
+}
+
+.meal-deal-card ul {
+  list-style: disc inside;
+  margin: 0 0 30px;
+  padding: 0;
+  flex: 1;
+}
+
+.meal-deal-card li {
+  font-size: 16px;
+  color: #1a1a1a;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.meal-deal-btn {
+  align-self: flex-start;
+}
+
+@media (max-width: 900px) {
+  .deals-feature-card { flex-direction: column; text-align: center; }
+  .deals-feature-emoji { margin: 0 auto; }
+  .deals-ways-grid { grid-template-columns: 1fr 1fr; }
+  .under3-grid, .meal-deals-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 768px) {
+  .deals-hero h1 { font-size: 36px; }
+  .deals-feature-content h2, .deals-ways h2, .deals-under3 h2, .deals-meal-deals h2 { font-size: 28px; }
+  .deals-ways-grid { grid-template-columns: 1fr; }
+}

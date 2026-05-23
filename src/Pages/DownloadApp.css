@@ -1,0 +1,317 @@
+/* ===== DOWNLOAD APP PAGE ===== */
+
+/* Hero Section */
+.dapp-hero {
+  background: linear-gradient(135deg, #DA291C 0%, #c0201a 50%, #27251F 100%);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 70px 80px;
+  gap: 60px;
+  min-height: 520px;
+  overflow: hidden;
+  position: relative;
+}
+
+.dapp-hero::before {
+  content: '';
+  position: absolute;
+  top: -80px;
+  right: -80px;
+  width: 400px;
+  height: 400px;
+  background: rgba(255, 199, 44, 0.08);
+  border-radius: 50%;
+}
+
+.dapp-hero-content {
+  flex: 1;
+  max-width: 520px;
+  z-index: 1;
+}
+
+.dapp-hero-title {
+  font-size: 46px;
+  font-weight: 900;
+  color: #FFC72C;
+  line-height: 1.1;
+  margin-bottom: 16px;
+}
+
+.dapp-hero-sub {
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 14px;
+}
+
+.dapp-hero-desc {
+  font-size: 15px;
+  color: rgba(255,255,255,0.85);
+  line-height: 1.7;
+  margin-bottom: 32px;
+}
+
+/* App Store Badges */
+.dapp-badges {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.dapp-badge {
+  display: inline-block;
+  transition: transform 0.2s, opacity 0.2s;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.dapp-badge:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+.badge-svg {
+  display: block;
+}
+
+/* Phone Mockup */
+.dapp-phone-wrap {
+  z-index: 1;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: floatPhone 3s ease-in-out infinite;
+}
+
+@keyframes floatPhone {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+}
+
+.dapp-phone {
+  width: 230px;
+  background: #1a1a1a;
+  border-radius: 36px;
+  padding: 14px;
+  box-shadow: 0 30px 80px rgba(0,0,0,0.6), 0 0 0 2px #333;
+}
+
+.dapp-phone-screen {
+  background: #fff;
+  border-radius: 24px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: 400px;
+}
+
+.app-screen-header {
+  background: #DA291C;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #fff;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.app-screen-header img {
+  filter: brightness(0) invert(1);
+}
+
+.app-screen-promo {
+  background: #FFC72C;
+  padding: 18px 16px;
+  text-align: center;
+}
+
+.app-promo-badge {
+  display: inline-block;
+  background: #DA291C;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 3px 10px;
+  border-radius: 20px;
+  margin-bottom: 6px;
+  letter-spacing: 1px;
+}
+
+.app-promo-text {
+  font-size: 15px;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin: 4px 0 2px;
+}
+
+.app-promo-sub {
+  font-size: 11px;
+  color: #444;
+  margin: 0;
+}
+
+.app-screen-menu {
+  flex: 1;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.app-menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: #f8f8f8;
+  font-size: 12px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.app-add-btn {
+  width: 22px;
+  height: 22px;
+  background: #DA291C;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 14px;
+}
+
+.app-screen-footer {
+  display: flex;
+  justify-content: space-around;
+  padding: 10px;
+  border-top: 1px solid #eee;
+  background: #fff;
+}
+
+.app-tab {
+  font-size: 18px;
+  opacity: 0.5;
+  cursor: pointer;
+}
+
+.app-tab.active {
+  opacity: 1;
+}
+
+/* ===== FEATURE ROWS ===== */
+.dapp-features {
+  padding: 70px 40px;
+}
+
+.dapp-feature-row {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  margin-bottom: 70px;
+  padding-bottom: 70px;
+  border-bottom: 1px solid #eee;
+}
+
+.dapp-feature-row:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+.dapp-feature-row.reverse {
+  flex-direction: row-reverse;
+}
+
+.dapp-feature-icon-col {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dapp-feature-icon-wrap {
+  width: 160px;
+  height: 160px;
+  background: #FFF8E1;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 72px;
+  box-shadow: 0 8px 30px rgba(255,199,44,0.25);
+  transition: transform 0.3s;
+}
+
+.dapp-feature-icon-wrap:hover {
+  transform: scale(1.05) rotate(-3deg);
+}
+
+.dapp-feature-content {
+  flex: 1;
+}
+
+.dapp-feature-content h2 {
+  font-size: 30px;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin-bottom: 14px;
+  line-height: 1.2;
+}
+
+.dapp-feature-content p {
+  font-size: 16px;
+  color: #444;
+  line-height: 1.7;
+  margin-bottom: 22px;
+}
+
+.dapp-cta-btn {
+  display: inline-block;
+  text-decoration: none;
+  padding: 13px 30px;
+  border-radius: 25px;
+  font-size: 15px;
+  font-weight: 700;
+  transition: background 0.2s, transform 0.1s;
+  margin-bottom: 14px;
+}
+
+.dapp-cta-btn:hover {
+  background: #e6b000;
+  transform: translateY(-2px);
+}
+
+.dapp-note {
+  font-size: 11px !important;
+  color: #888 !important;
+  line-height: 1.5 !important;
+  margin-bottom: 0 !important;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .dapp-hero {
+    flex-direction: column;
+    padding: 50px 30px;
+    text-align: center;
+  }
+
+  .dapp-hero-title { font-size: 32px; }
+
+  .dapp-badges { justify-content: center; }
+
+  .dapp-feature-row,
+  .dapp-feature-row.reverse {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .dapp-feature-icon-col {
+    justify-content: center;
+  }
+}

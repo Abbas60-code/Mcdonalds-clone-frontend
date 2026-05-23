@@ -1,0 +1,75 @@
+.promo-card {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  margin-bottom: 60px;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .promo-card {
+    flex-direction: row;
+    align-items: stretch; /* So image and content match height if needed */
+  }
+
+  /* Optional: we can alternate if we wanted, but design seems mostly image left or sometimes right depending on the promo. */
+}
+
+.promo-image {
+  flex: 1;
+  width: 100%;
+}
+
+.promo-image img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px; /* Optional, McDonald's often has slight border radius on some cards or flat edges on others */
+}
+
+.placeholder-image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-color: #f0f0f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-gray);
+  font-weight: bold;
+  font-size: 24px;
+}
+
+.promo-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 0 20px;
+}
+
+.promo-content h2 {
+  font-size: 36px;
+  margin-bottom: 16px;
+  color: var(--text-dark);
+}
+
+.promo-content p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+  color: var(--text-dark);
+}
+
+.disclaimer {
+  font-size: 10px !important;
+  color: var(--text-gray) !important;
+  margin-top: 20px;
+}
+
+/* Optional responsive tweak */
+@media (max-width: 767px) {
+  .promo-content {
+    padding: 20px 0;
+  }
+}

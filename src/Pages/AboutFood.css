@@ -1,0 +1,103 @@
+/* ===== ABOUT OUR FOOD PAGE ===== */
+
+.food-hero {
+  background: #27251F;
+  color: #fff;
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.food-hero-inner {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.food-hero h1 {
+  font-size: 46px;
+  font-weight: 900;
+  color: #FFC72C;
+  margin-bottom: 24px;
+}
+
+.food-hero p {
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+
+.food-note {
+  font-size: 13px !important;
+  color: #aaa !important;
+}
+
+/* Topics Grid */
+.food-topics {
+  padding: 80px 40px;
+}
+
+.topics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.topic-card {
+  background: #f9f9f9;
+  border-radius: 16px;
+  padding: 40px;
+  border-top: 6px solid #FFC72C;
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+}
+
+.topic-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.topic-card h2 {
+  font-size: 28px;
+  font-weight: 900;
+  color: #1a1a1a;
+  margin-bottom: 16px;
+}
+
+.topic-card p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  flex: 1;
+}
+
+.food-note-small {
+  font-size: 12px !important;
+  color: #888 !important;
+  margin-bottom: 24px !important;
+  flex: none !important;
+}
+
+.topic-link {
+  font-size: 15px;
+  font-weight: 800;
+  color: #DA291C;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  align-self: flex-start;
+}
+
+.topic-link span {
+  transition: transform 0.2s;
+}
+
+.topic-link:hover span {
+  transform: translateX(4px);
+}
+
+@media (max-width: 768px) {
+  .topics-grid { grid-template-columns: 1fr; }
+  .food-hero h1 { font-size: 36px; }
+}
